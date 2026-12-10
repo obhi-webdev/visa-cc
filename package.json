@@ -1,0 +1,23 @@
+{
+  "name": "internal-visa-tracker-mongo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client"
+  ],
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env dev.mjs",
+    "server": "node --env-file-if-exists=.env server/index.mjs",
+    "build": "npm run build --workspace client",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test server/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.17.0"
+  }
+}

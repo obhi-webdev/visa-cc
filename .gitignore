@@ -1,0 +1,38 @@
+node_modules/
+client/dist/
+server/data/
+.env
+.env.*
+
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build files
+dist/
+build/
+.vercel/
+
+# Private data and sessions
+data/
+sessions/
+*session*.json
+*.log
+
+# Backups
+backups/
+*.backup*
+*.bak
+*.zip
+
+# macOS
+.DS_Store
