@@ -1,0 +1,72 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "npm run build && node scripts/preview-build.mjs",
+  "outputDirectory": "client/dist",
+  "rewrites": [
+    {
+      "source": "/api/health",
+      "destination": "/api/handler?trackerRoute=/api/health"
+    },
+    {
+      "source": "/api/auth/login",
+      "destination": "/api/handler?trackerRoute=/api/auth/login"
+    },
+    {
+      "source": "/api/auth/me",
+      "destination": "/api/handler?trackerRoute=/api/auth/me"
+    },
+    {
+      "source": "/api/auth/logout",
+      "destination": "/api/handler?trackerRoute=/api/auth/logout"
+    },
+    {
+      "source": "/api/public/summary",
+      "destination": "/api/handler?trackerRoute=/api/public/summary"
+    },
+    {
+      "source": "/api/public/branding",
+      "destination": "/api/handler?trackerRoute=/api/public/branding"
+    },
+    {
+      "source": "/api/admin/branding/upload",
+      "destination": "/api/handler?trackerRoute=/api/admin/branding/upload"
+    },
+    {
+      "source": "/api/tracker",
+      "destination": "/api/handler?trackerRoute=/api/tracker"
+    },
+    {
+      "source": "/admin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/my-requests",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/submission",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/edelivery",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    }
+  ]
+}
