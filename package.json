@@ -11,13 +11,14 @@
     "server": "node --env-file-if-exists=.env server/index.mjs",
     "build": "npm run build --workspace client",
     "start": "node --env-file-if-exists=.env server/index.mjs",
-    "test": "node --test server/*.test.mjs"
+    "test": "node --test server/*.test.mjs",
+    "hostinger-build": "vite build client"
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": "22.x"
   },
   "dependencies": {
     "express": "^5.1.0",
-    "mongodb": "^6.17.0"
+    "mongodb": "7.10.0"
   }
 }
